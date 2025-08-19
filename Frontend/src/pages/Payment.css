@@ -1,0 +1,58 @@
+body,
+.dashboard-container,
+.payment-form,
+.payment-btn,
+.payment-input {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+.dashboard-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.payment-input {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.payment-btn {
+  padding: 0.75rem 0;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.payment-btn:disabled {
+  background: #b3d1ff;
+  cursor: not-allowed;
+}
+.payment-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    max-width: 98vw;
+    padding: 1rem 0.5rem;
+  }
+  .payment-btn {
+    font-size: 1rem;
+  }
+}

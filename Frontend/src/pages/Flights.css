@@ -1,0 +1,222 @@
+/* Flights.css */
+body,
+.flights-container,
+.flights-table,
+.flights-btn,
+.flights-form-input {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+.flights-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.flights-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #1a1a1a;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Filter Section */
+.flights-filters {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #495057;
+  font-size: 0.9rem;
+}
+
+.filter-input {
+  padding: 0.75rem 1rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Table Styling */
+.flights-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.flights-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 1rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.flights-table td {
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid #e9ecef;
+  color: #495057;
+}
+
+.flights-table tr:hover {
+  background: #f8f9fa;
+}
+
+.flights-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Button Styling */
+.flights-btn {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.flights-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* Loading and Error States */
+.flights-loading,
+.flights-error {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+.flights-error {
+  color: #dc3545;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .flights-container {
+    margin: 20px auto;
+    padding: 1.5rem 1rem;
+  }
+  
+  .flights-title {
+    font-size: 2rem;
+  }
+  
+  .flights-filters {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .flights-container {
+    margin: 10px auto;
+    padding: 1rem 0.75rem;
+    border-radius: 12px;
+  }
+  
+  .flights-title {
+    font-size: 1.75rem;
+  }
+  
+  .flights-filters {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+  
+  .flights-table {
+    font-size: 0.9rem;
+  }
+  
+  .flights-table th,
+  .flights-table td {
+    padding: 0.75rem 0.5rem;
+  }
+  
+  /* Make table scrollable on mobile */
+  .flights-table-container {
+    overflow-x: auto;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .flights-container {
+    margin: 5px auto;
+    padding: 0.75rem 0.5rem;
+  }
+  
+  .flights-title {
+    font-size: 1.5rem;
+  }
+  
+  .flights-filters {
+    padding: 0.75rem;
+  }
+  
+  .filter-input {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.9rem;
+  }
+  
+  .flights-table {
+    font-size: 0.85rem;
+  }
+  
+  .flights-table th,
+  .flights-table td {
+    padding: 0.625rem 0.375rem;
+  }
+  
+  .flights-btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.85rem;
+  }
+}

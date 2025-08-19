@@ -1,0 +1,80 @@
+body,
+.dashboard-container,
+.flight-details-section,
+.flight-details-table,
+.flight-details-btn,
+.flight-details-form-input {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.flight-details-section {
+  margin-bottom: 2rem;
+}
+
+.flight-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+.flight-details-table th,
+.flight-details-table td {
+  padding: 0.75rem 0.5rem;
+  border: 1px solid #eee;
+  text-align: left;
+}
+.flight-details-btn {
+  padding: 0.5rem 1.2rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.flight-details-btn:hover {
+  background: #0056b3;
+}
+.flight-details-form-input {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-container {
+    padding: 1rem 0.5rem;
+    max-width: 100vw;
+  }
+  .flight-details-table th,
+  .flight-details-table td {
+    font-size: 0.95rem;
+    padding: 0.5rem 0.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    padding: 0.5rem 0.2rem;
+  }
+  .flight-details-btn {
+    font-size: 0.95rem;
+    padding: 0.5rem 0.5rem;
+  }
+  .flight-details-table th,
+  .flight-details-table td {
+    font-size: 0.9rem;
+  }
+}

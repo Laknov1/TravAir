@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Booking Confirmation</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background-color: #1a73e8; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background-color: #f9f9f9; }
+        .booking-details { 
+            background: white; 
+            padding: 15px; 
+            border-radius: 5px; 
+            margin: 15px 0; 
+            border: 1px solid #ddd;
+        }
+        .button {
+            display: inline-block; 
+            padding: 10px 20px; 
+            background-color: #1a73e8; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .footer { 
+            margin-top: 20px; 
+            font-size: 12px; 
+            text-align: center; 
+            color: #666; 
+        }
+        table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Booking Confirmed!</h1>
+        </div>
+        <div class="content">
+            <p>Hello <span th:text="${name}"></span>,</p>
+            <p>Thank you for booking with TravAir. Your flight has been successfully booked!</p>
+            
+            <div class="booking-details">
+                <h3>Booking Details</h3>
+                <table>
+                    <tr>
+                        <th>Booking Reference</th>
+                        <td th:text="${bookingDetails.bookingNumber}">-</td>
+                    </tr>
+                    <tr>
+                        <th>Flight Number</th>
+                        <td th:text="${bookingDetails.flightNumber}">-</td>
+                    </tr>
+                    <tr>
+                        <th>From</th>
+                        <td>
+                            <span th:text="${bookingDetails.departureAirport}"></span> 
+                            (<span th:text="${bookingDetails.departureCode}"></span>)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>To</th>
+                        <td>
+                            <span th:text="${bookingDetails.arrivalAirport}"></span> 
+                            (<span th:text="${bookingDetails.arrivalCode}"></span>)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Date</th>
+                        <td th:text="${bookingDetails.departureDate}">-</td>
+                    </tr>
+                    <tr>
+                        <th>Time</th>
+                        <td th:text="${bookingDetails.departureTime} - ${bookingDetails.arrivalTime}">-</td>
+                    </tr>
+                    <tr>
+                        <th>Passenger</th>
+                        <td th:text="${bookingDetails.passengerName}">-</td>
+                    </tr>
+                    <tr>
+                        <th>Total Amount</th>
+                        <td th:text="${'$' + bookingDetails.totalAmount}">-</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div style="text-align: center;">
+                <a th:href="${dashboardUrl}" class="button">View My Bookings</a>
+            </div>
+            
+            <p>If you have any questions about your booking, please contact our customer service.</p>
+            
+            <p>Safe Travels,<br>The TravAir Team</p>
+        </div>
+        <div class="footer">
+            <p>© 2025 TravAir. All rights reserved.</p>
+            <p>This is an automated message, please do not reply to this email.</p>
+        </div>
+    </div>
+</body>
+</html>
